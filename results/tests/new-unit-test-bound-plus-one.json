@@ -1,0 +1,102 @@
+{
+  "tests": 1,
+  "failures": 1,
+  "disabled": 0,
+  "errors": 0,
+  "timestamp": "2026-12-08T18:01:25Z",
+  "time": "0.021s",
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "FindSolutionAtSchedulingLowerBoundTest",
+      "tests": 1,
+      "failures": 1,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T18:01:25Z",
+      "time": "0.021s",
+      "testsuite": [
+        {
+          "name": "ReturnsOnlyOptimalSolutions",
+          "file": "ortools\/sat\/scheduling_local_search_test.cc",
+          "line": 357,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T18:01:25Z",
+          "time": "0.021s",
+          "classname": "FindSolutionAtSchedulingLowerBoundTest",
+          "failures": [
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 17\n  BruteForceMakespan(problem)\n    Which is: 16\ninstance 1\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 19\n  BruteForceMakespan(problem)\n    Which is: 18\ninstance 3\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 17\n  BruteForceMakespan(problem)\n    Which is: 16\ninstance 4\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 16\n  BruteForceMakespan(problem)\n    Which is: 15\ninstance 10\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 10\n  BruteForceMakespan(problem)\n    Which is: 9\ninstance 17\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 8\n  BruteForceMakespan(problem)\n    Which is: 7\ninstance 23\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 17\n  BruteForceMakespan(problem)\n    Which is: 16\ninstance 30\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 10\n  BruteForceMakespan(problem)\n    Which is: 9\ninstance 36\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 10\n  BruteForceMakespan(problem)\n    Which is: 9\ninstance 53\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 16\n  BruteForceMakespan(problem)\n    Which is: 15\ninstance 55\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 10\n  BruteForceMakespan(problem)\n    Which is: 9\ninstance 72\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 19\n  BruteForceMakespan(problem)\n    Which is: 18\ninstance 74\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 9\n  BruteForceMakespan(problem)\n    Which is: 8\ninstance 81\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 14\n  BruteForceMakespan(problem)\n    Which is: 13\ninstance 83\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 11\n  BruteForceMakespan(problem)\n    Which is: 10\ninstance 87\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 10\n  BruteForceMakespan(problem)\n    Which is: 9\ninstance 90\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/scheduling_local_search_test.cc:374\nExpected equality of these values:\n  ComputeInnerObjective(model_proto.objective(), solution)\n    Which is: 17\n  BruteForceMakespan(problem)\n    Which is: 16\ninstance 94\n",
+              "type": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
