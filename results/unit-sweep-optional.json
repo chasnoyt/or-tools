@@ -1,0 +1,64 @@
+{
+ "googletest": "52eb8108c5bdec04579160ae17225d66034bd723",
+ "test_source": "ortools/sat/disjunctive_test.cc",
+ "extra_tests": "sweep_boundary_tests.inc",
+ "variants": {
+  "v0": {
+   "exit_code": 0,
+   "tests": 21,
+   "failures": 0,
+   "errors": 0,
+   "disabled": 0,
+   "failed": [],
+   "not_run": [],
+   "seconds": "1.176s"
+  },
+  "v4": {
+   "exit_code": 0,
+   "tests": 21,
+   "failures": 0,
+   "errors": 0,
+   "disabled": 0,
+   "failed": [],
+   "not_run": [],
+   "seconds": "1.131s"
+  },
+  "m1": {
+   "exit_code": 1,
+   "tests": 21,
+   "failures": 1,
+   "errors": 0,
+   "disabled": 0,
+   "failed": [
+    "DisjunctiveConstraintTest.PrecedenceSweepGroupBoundary"
+   ],
+   "not_run": [],
+   "seconds": "1.18s"
+  },
+  "m2": {
+   "exit_code": 1,
+   "tests": 21,
+   "failures": 2,
+   "errors": 0,
+   "disabled": 0,
+   "failed": [
+    "DisjunctiveConstraintTest.PrecedenceSweepGroupBoundary",
+    "DisjunctiveConstraintTest.PrecedenceSweepGroupBoundaryWithOptionalTask"
+   ],
+   "not_run": [],
+   "seconds": "1.147s"
+  },
+  "m4": {
+   "exit_code": 1,
+   "tests": 21,
+   "failures": 1,
+   "errors": 0,
+   "disabled": 0,
+   "failed": [
+    "DisjunctiveConstraintTest.PrecedenceSweepGroupBoundary"
+   ],
+   "not_run": [],
+   "seconds": "1.172s"
+  }
+ }
+}
