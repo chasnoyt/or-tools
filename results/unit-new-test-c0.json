@@ -1,0 +1,32 @@
+{
+  "tests": 1,
+  "failures": 0,
+  "disabled": 0,
+  "errors": 0,
+  "timestamp": "2026-12-08T16:53:39Z",
+  "time": "0.143s",
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "SolveCpModelTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:39Z",
+      "time": "0.143s",
+      "testsuite": [
+        {
+          "name": "JobShopAtMachineWorkloadBound",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8678,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:39Z",
+          "time": "0.143s",
+          "classname": "SolveCpModelTest"
+        }
+      ]
+    }
+  ]
+}

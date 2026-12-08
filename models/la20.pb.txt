@@ -1,0 +1,313 @@
+name: "la20"
+variables {domain: [0, 5436]}
+variables {domain: [0, 5364]}
+variables {domain: [0, 5390]}
+variables {domain: [0, 5405]}
+variables {domain: [0, 5413]}
+variables {domain: [0, 5408]}
+variables {domain: [0, 5439]}
+variables {domain: [0, 5426]}
+variables {domain: [0, 5364]}
+variables {domain: [0, 5405]}
+variables {domain: [0, 5424]}
+variables {domain: [0, 5375]}
+variables {domain: [0, 5380]}
+variables {domain: [0, 5381]}
+variables {domain: [0, 5399]}
+variables {domain: [0, 5380]}
+variables {domain: [0, 5420]}
+variables {domain: [0, 5368]}
+variables {domain: [0, 5390]}
+variables {domain: [0, 5430]}
+variables {domain: [0, 5360]}
+variables {domain: [0, 5408]}
+variables {domain: [0, 5405]}
+variables {domain: [0, 5421]}
+variables {domain: [0, 5401]}
+variables {domain: [0, 5362]}
+variables {domain: [0, 5356]}
+variables {domain: [0, 5414]}
+variables {domain: [0, 5361]}
+variables {domain: [0, 5416]}
+variables {domain: [0, 5365]}
+variables {domain: [0, 5368]}
+variables {domain: [0, 5389]}
+variables {domain: [0, 5437]}
+variables {domain: [0, 5415]}
+variables {domain: [0, 5386]}
+variables {domain: [0, 5407]}
+variables {domain: [0, 5365]}
+variables {domain: [0, 5404]}
+variables {domain: [0, 5348]}
+variables {domain: [0, 5354]}
+variables {domain: [0, 5405]}
+variables {domain: [0, 5357]}
+variables {domain: [0, 5428]}
+variables {domain: [0, 5374]}
+variables {domain: [0, 5395]}
+variables {domain: [0, 5386]}
+variables {domain: [0, 5365]}
+variables {domain: [0, 5389]}
+variables {domain: [0, 5438]}
+variables {domain: [0, 5437]}
+variables {domain: [0, 5436]}
+variables {domain: [0, 5387]}
+variables {domain: [0, 5368]}
+variables {domain: [0, 5416]}
+variables {domain: [0, 5349]}
+variables {domain: [0, 5400]}
+variables {domain: [0, 5435]}
+variables {domain: [0, 5391]}
+variables {domain: [0, 5409]}
+variables {domain: [0, 5375]}
+variables {domain: [0, 5353]}
+variables {domain: [0, 5347]}
+variables {domain: [0, 5358]}
+variables {domain: [0, 5346]}
+variables {domain: [0, 5418]}
+variables {domain: [0, 5359]}
+variables {domain: [0, 5349]}
+variables {domain: [0, 5417]}
+variables {domain: [0, 5372]}
+variables {domain: [0, 5350]}
+variables {domain: [0, 5353]}
+variables {domain: [0, 5360]}
+variables {domain: [0, 5393]}
+variables {domain: [0, 5364]}
+variables {domain: [0, 5413]}
+variables {domain: [0, 5406]}
+variables {domain: [0, 5386]}
+variables {domain: [0, 5404]}
+variables {domain: [0, 5389]}
+variables {domain: [0, 5385]}
+variables {domain: [0, 5400]}
+variables {domain: [0, 5357]}
+variables {domain: [0, 5433]}
+variables {domain: [0, 5438]}
+variables {domain: [0, 5423]}
+variables {domain: [0, 5352]}
+variables {domain: [0, 5396]}
+variables {domain: [0, 5376]}
+variables {domain: [0, 5418]}
+variables {domain: [0, 5424]}
+variables {domain: [0, 5384]}
+variables {domain: [0, 5377]}
+variables {domain: [0, 5419]}
+variables {domain: [0, 5363]}
+variables {domain: [0, 5374]}
+variables {domain: [0, 5401]}
+variables {domain: [0, 5346]}
+variables {domain: [0, 5412]}
+variables {domain: [0, 5361]}
+variables {domain: [0, 5445]}
+constraints {interval {start {vars: 0 coeffs: 1} end {vars: 0 coeffs: 1 offset: 9} size {offset: 9}}}
+constraints {interval {start {vars: 1 coeffs: 1} end {vars: 1 coeffs: 1 offset: 81} size {offset: 81}}}
+constraints {interval {start {vars: 2 coeffs: 1} end {vars: 2 coeffs: 1 offset: 55} size {offset: 55}}}
+constraints {interval {start {vars: 3 coeffs: 1} end {vars: 3 coeffs: 1 offset: 40} size {offset: 40}}}
+constraints {interval {start {vars: 4 coeffs: 1} end {vars: 4 coeffs: 1 offset: 32} size {offset: 32}}}
+constraints {interval {start {vars: 5 coeffs: 1} end {vars: 5 coeffs: 1 offset: 37} size {offset: 37}}}
+constraints {interval {start {vars: 6 coeffs: 1} end {vars: 6 coeffs: 1 offset: 6} size {offset: 6}}}
+constraints {interval {start {vars: 7 coeffs: 1} end {vars: 7 coeffs: 1 offset: 19} size {offset: 19}}}
+constraints {interval {start {vars: 8 coeffs: 1} end {vars: 8 coeffs: 1 offset: 81} size {offset: 81}}}
+constraints {interval {start {vars: 9 coeffs: 1} end {vars: 9 coeffs: 1 offset: 40} size {offset: 40}}}
+constraints {interval {start {vars: 10 coeffs: 1} end {vars: 10 coeffs: 1 offset: 21} size {offset: 21}}}
+constraints {interval {start {vars: 11 coeffs: 1} end {vars: 11 coeffs: 1 offset: 70} size {offset: 70}}}
+constraints {interval {start {vars: 12 coeffs: 1} end {vars: 12 coeffs: 1 offset: 65} size {offset: 65}}}
+constraints {interval {start {vars: 13 coeffs: 1} end {vars: 13 coeffs: 1 offset: 64} size {offset: 64}}}
+constraints {interval {start {vars: 14 coeffs: 1} end {vars: 14 coeffs: 1 offset: 46} size {offset: 46}}}
+constraints {interval {start {vars: 15 coeffs: 1} end {vars: 15 coeffs: 1 offset: 65} size {offset: 65}}}
+constraints {interval {start {vars: 16 coeffs: 1} end {vars: 16 coeffs: 1 offset: 25} size {offset: 25}}}
+constraints {interval {start {vars: 17 coeffs: 1} end {vars: 17 coeffs: 1 offset: 77} size {offset: 77}}}
+constraints {interval {start {vars: 18 coeffs: 1} end {vars: 18 coeffs: 1 offset: 55} size {offset: 55}}}
+constraints {interval {start {vars: 19 coeffs: 1} end {vars: 19 coeffs: 1 offset: 15} size {offset: 15}}}
+constraints {interval {start {vars: 20 coeffs: 1} end {vars: 20 coeffs: 1 offset: 85} size {offset: 85}}}
+constraints {interval {start {vars: 21 coeffs: 1} end {vars: 21 coeffs: 1 offset: 37} size {offset: 37}}}
+constraints {interval {start {vars: 22 coeffs: 1} end {vars: 22 coeffs: 1 offset: 40} size {offset: 40}}}
+constraints {interval {start {vars: 23 coeffs: 1} end {vars: 23 coeffs: 1 offset: 24} size {offset: 24}}}
+constraints {interval {start {vars: 24 coeffs: 1} end {vars: 24 coeffs: 1 offset: 44} size {offset: 44}}}
+constraints {interval {start {vars: 25 coeffs: 1} end {vars: 25 coeffs: 1 offset: 83} size {offset: 83}}}
+constraints {interval {start {vars: 26 coeffs: 1} end {vars: 26 coeffs: 1 offset: 89} size {offset: 89}}}
+constraints {interval {start {vars: 27 coeffs: 1} end {vars: 27 coeffs: 1 offset: 31} size {offset: 31}}}
+constraints {interval {start {vars: 28 coeffs: 1} end {vars: 28 coeffs: 1 offset: 84} size {offset: 84}}}
+constraints {interval {start {vars: 29 coeffs: 1} end {vars: 29 coeffs: 1 offset: 29} size {offset: 29}}}
+constraints {interval {start {vars: 30 coeffs: 1} end {vars: 30 coeffs: 1 offset: 80} size {offset: 80}}}
+constraints {interval {start {vars: 31 coeffs: 1} end {vars: 31 coeffs: 1 offset: 77} size {offset: 77}}}
+constraints {interval {start {vars: 32 coeffs: 1} end {vars: 32 coeffs: 1 offset: 56} size {offset: 56}}}
+constraints {interval {start {vars: 33 coeffs: 1} end {vars: 33 coeffs: 1 offset: 8} size {offset: 8}}}
+constraints {interval {start {vars: 34 coeffs: 1} end {vars: 34 coeffs: 1 offset: 30} size {offset: 30}}}
+constraints {interval {start {vars: 35 coeffs: 1} end {vars: 35 coeffs: 1 offset: 59} size {offset: 59}}}
+constraints {interval {start {vars: 36 coeffs: 1} end {vars: 36 coeffs: 1 offset: 38} size {offset: 38}}}
+constraints {interval {start {vars: 37 coeffs: 1} end {vars: 37 coeffs: 1 offset: 80} size {offset: 80}}}
+constraints {interval {start {vars: 38 coeffs: 1} end {vars: 38 coeffs: 1 offset: 41} size {offset: 41}}}
+constraints {interval {start {vars: 39 coeffs: 1} end {vars: 39 coeffs: 1 offset: 97} size {offset: 97}}}
+constraints {interval {start {vars: 40 coeffs: 1} end {vars: 40 coeffs: 1 offset: 91} size {offset: 91}}}
+constraints {interval {start {vars: 41 coeffs: 1} end {vars: 41 coeffs: 1 offset: 40} size {offset: 40}}}
+constraints {interval {start {vars: 42 coeffs: 1} end {vars: 42 coeffs: 1 offset: 88} size {offset: 88}}}
+constraints {interval {start {vars: 43 coeffs: 1} end {vars: 43 coeffs: 1 offset: 17} size {offset: 17}}}
+constraints {interval {start {vars: 44 coeffs: 1} end {vars: 44 coeffs: 1 offset: 71} size {offset: 71}}}
+constraints {interval {start {vars: 45 coeffs: 1} end {vars: 45 coeffs: 1 offset: 50} size {offset: 50}}}
+constraints {interval {start {vars: 46 coeffs: 1} end {vars: 46 coeffs: 1 offset: 59} size {offset: 59}}}
+constraints {interval {start {vars: 47 coeffs: 1} end {vars: 47 coeffs: 1 offset: 80} size {offset: 80}}}
+constraints {interval {start {vars: 48 coeffs: 1} end {vars: 48 coeffs: 1 offset: 56} size {offset: 56}}}
+constraints {interval {start {vars: 49 coeffs: 1} end {vars: 49 coeffs: 1 offset: 7} size {offset: 7}}}
+constraints {interval {start {vars: 50 coeffs: 1} end {vars: 50 coeffs: 1 offset: 8} size {offset: 8}}}
+constraints {interval {start {vars: 51 coeffs: 1} end {vars: 51 coeffs: 1 offset: 9} size {offset: 9}}}
+constraints {interval {start {vars: 52 coeffs: 1} end {vars: 52 coeffs: 1 offset: 58} size {offset: 58}}}
+constraints {interval {start {vars: 53 coeffs: 1} end {vars: 53 coeffs: 1 offset: 77} size {offset: 77}}}
+constraints {interval {start {vars: 54 coeffs: 1} end {vars: 54 coeffs: 1 offset: 29} size {offset: 29}}}
+constraints {interval {start {vars: 55 coeffs: 1} end {vars: 55 coeffs: 1 offset: 96} size {offset: 96}}}
+constraints {interval {start {vars: 56 coeffs: 1} end {vars: 56 coeffs: 1 offset: 45} size {offset: 45}}}
+constraints {interval {start {vars: 57 coeffs: 1} end {vars: 57 coeffs: 1 offset: 10} size {offset: 10}}}
+constraints {interval {start {vars: 58 coeffs: 1} end {vars: 58 coeffs: 1 offset: 54} size {offset: 54}}}
+constraints {interval {start {vars: 59 coeffs: 1} end {vars: 59 coeffs: 1 offset: 36} size {offset: 36}}}
+constraints {interval {start {vars: 60 coeffs: 1} end {vars: 60 coeffs: 1 offset: 70} size {offset: 70}}}
+constraints {interval {start {vars: 61 coeffs: 1} end {vars: 61 coeffs: 1 offset: 92} size {offset: 92}}}
+constraints {interval {start {vars: 62 coeffs: 1} end {vars: 62 coeffs: 1 offset: 98} size {offset: 98}}}
+constraints {interval {start {vars: 63 coeffs: 1} end {vars: 63 coeffs: 1 offset: 87} size {offset: 87}}}
+constraints {interval {start {vars: 64 coeffs: 1} end {vars: 64 coeffs: 1 offset: 99} size {offset: 99}}}
+constraints {interval {start {vars: 65 coeffs: 1} end {vars: 65 coeffs: 1 offset: 27} size {offset: 27}}}
+constraints {interval {start {vars: 66 coeffs: 1} end {vars: 66 coeffs: 1 offset: 86} size {offset: 86}}}
+constraints {interval {start {vars: 67 coeffs: 1} end {vars: 67 coeffs: 1 offset: 96} size {offset: 96}}}
+constraints {interval {start {vars: 68 coeffs: 1} end {vars: 68 coeffs: 1 offset: 28} size {offset: 28}}}
+constraints {interval {start {vars: 69 coeffs: 1} end {vars: 69 coeffs: 1 offset: 73} size {offset: 73}}}
+constraints {interval {start {vars: 70 coeffs: 1} end {vars: 70 coeffs: 1 offset: 95} size {offset: 95}}}
+constraints {interval {start {vars: 71 coeffs: 1} end {vars: 71 coeffs: 1 offset: 92} size {offset: 92}}}
+constraints {interval {start {vars: 72 coeffs: 1} end {vars: 72 coeffs: 1 offset: 85} size {offset: 85}}}
+constraints {interval {start {vars: 73 coeffs: 1} end {vars: 73 coeffs: 1 offset: 52} size {offset: 52}}}
+constraints {interval {start {vars: 74 coeffs: 1} end {vars: 74 coeffs: 1 offset: 81} size {offset: 81}}}
+constraints {interval {start {vars: 75 coeffs: 1} end {vars: 75 coeffs: 1 offset: 32} size {offset: 32}}}
+constraints {interval {start {vars: 76 coeffs: 1} end {vars: 76 coeffs: 1 offset: 39} size {offset: 39}}}
+constraints {interval {start {vars: 77 coeffs: 1} end {vars: 77 coeffs: 1 offset: 59} size {offset: 59}}}
+constraints {interval {start {vars: 78 coeffs: 1} end {vars: 78 coeffs: 1 offset: 41} size {offset: 41}}}
+constraints {interval {start {vars: 79 coeffs: 1} end {vars: 79 coeffs: 1 offset: 56} size {offset: 56}}}
+constraints {interval {start {vars: 80 coeffs: 1} end {vars: 80 coeffs: 1 offset: 60} size {offset: 60}}}
+constraints {interval {start {vars: 81 coeffs: 1} end {vars: 81 coeffs: 1 offset: 45} size {offset: 45}}}
+constraints {interval {start {vars: 82 coeffs: 1} end {vars: 82 coeffs: 1 offset: 88} size {offset: 88}}}
+constraints {interval {start {vars: 83 coeffs: 1} end {vars: 83 coeffs: 1 offset: 12} size {offset: 12}}}
+constraints {interval {start {vars: 84 coeffs: 1} end {vars: 84 coeffs: 1 offset: 7} size {offset: 7}}}
+constraints {interval {start {vars: 85 coeffs: 1} end {vars: 85 coeffs: 1 offset: 22} size {offset: 22}}}
+constraints {interval {start {vars: 86 coeffs: 1} end {vars: 86 coeffs: 1 offset: 93} size {offset: 93}}}
+constraints {interval {start {vars: 87 coeffs: 1} end {vars: 87 coeffs: 1 offset: 49} size {offset: 49}}}
+constraints {interval {start {vars: 88 coeffs: 1} end {vars: 88 coeffs: 1 offset: 69} size {offset: 69}}}
+constraints {interval {start {vars: 89 coeffs: 1} end {vars: 89 coeffs: 1 offset: 27} size {offset: 27}}}
+constraints {interval {start {vars: 90 coeffs: 1} end {vars: 90 coeffs: 1 offset: 21} size {offset: 21}}}
+constraints {interval {start {vars: 91 coeffs: 1} end {vars: 91 coeffs: 1 offset: 61} size {offset: 61}}}
+constraints {interval {start {vars: 92 coeffs: 1} end {vars: 92 coeffs: 1 offset: 68} size {offset: 68}}}
+constraints {interval {start {vars: 93 coeffs: 1} end {vars: 93 coeffs: 1 offset: 26} size {offset: 26}}}
+constraints {interval {start {vars: 94 coeffs: 1} end {vars: 94 coeffs: 1 offset: 82} size {offset: 82}}}
+constraints {interval {start {vars: 95 coeffs: 1} end {vars: 95 coeffs: 1 offset: 71} size {offset: 71}}}
+constraints {interval {start {vars: 96 coeffs: 1} end {vars: 96 coeffs: 1 offset: 44} size {offset: 44}}}
+constraints {interval {start {vars: 97 coeffs: 1} end {vars: 97 coeffs: 1 offset: 99} size {offset: 99}}}
+constraints {interval {start {vars: 98 coeffs: 1} end {vars: 98 coeffs: 1 offset: 33} size {offset: 33}}}
+constraints {interval {start {vars: 99 coeffs: 1} end {vars: 99 coeffs: 1 offset: 84} size {offset: 84}}}
+constraints {no_overlap {intervals: [6,17,22,33,40,56,68,77,82,90]}}
+constraints {no_overlap {intervals: [1,14,24,37,43,54,62,70,84,99]}}
+constraints {no_overlap {intervals: [3,11,20,34,44,50,69,78,83,91]}}
+constraints {no_overlap {intervals: [5,18,23,36,45,52,61,72,80,92]}}
+constraints {no_overlap {intervals: [2,13,26,30,42,58,60,73,86,97]}}
+constraints {no_overlap {intervals: [7,15,21,35,48,53,63,79,85,93]}}
+constraints {no_overlap {intervals: [0,19,25,31,41,51,64,74,89,94]}}
+constraints {no_overlap {intervals: [9,10,28,32,49,59,65,71,88,98]}}
+constraints {no_overlap {intervals: [4,16,27,39,47,55,66,76,81,96]}}
+constraints {no_overlap {intervals: [8,12,29,38,46,57,67,75,87,95]}}
+constraints {linear {vars: [1,0] coeffs: [1,-1] domain: [9,5445]}}
+constraints {linear {vars: [2,1] coeffs: [1,-1] domain: [81,5445]}}
+constraints {linear {vars: [3,2] coeffs: [1,-1] domain: [55,5445]}}
+constraints {linear {vars: [4,3] coeffs: [1,-1] domain: [40,5445]}}
+constraints {linear {vars: [5,4] coeffs: [1,-1] domain: [32,5445]}}
+constraints {linear {vars: [6,5] coeffs: [1,-1] domain: [37,5445]}}
+constraints {linear {vars: [7,6] coeffs: [1,-1] domain: [6,5445]}}
+constraints {linear {vars: [8,7] coeffs: [1,-1] domain: [19,5445]}}
+constraints {linear {vars: [9,8] coeffs: [1,-1] domain: [81,5445]}}
+constraints {linear {vars: [100,9] coeffs: [1,-1] domain: [40,5445]}}
+constraints {linear {vars: [11,10] coeffs: [1,-1] domain: [21,5445]}}
+constraints {linear {vars: [12,11] coeffs: [1,-1] domain: [70,5445]}}
+constraints {linear {vars: [13,12] coeffs: [1,-1] domain: [65,5445]}}
+constraints {linear {vars: [14,13] coeffs: [1,-1] domain: [64,5445]}}
+constraints {linear {vars: [15,14] coeffs: [1,-1] domain: [46,5445]}}
+constraints {linear {vars: [16,15] coeffs: [1,-1] domain: [65,5445]}}
+constraints {linear {vars: [17,16] coeffs: [1,-1] domain: [25,5445]}}
+constraints {linear {vars: [18,17] coeffs: [1,-1] domain: [77,5445]}}
+constraints {linear {vars: [19,18] coeffs: [1,-1] domain: [55,5445]}}
+constraints {linear {vars: [100,19] coeffs: [1,-1] domain: [15,5445]}}
+constraints {linear {vars: [21,20] coeffs: [1,-1] domain: [85,5445]}}
+constraints {linear {vars: [22,21] coeffs: [1,-1] domain: [37,5445]}}
+constraints {linear {vars: [23,22] coeffs: [1,-1] domain: [40,5445]}}
+constraints {linear {vars: [24,23] coeffs: [1,-1] domain: [24,5445]}}
+constraints {linear {vars: [25,24] coeffs: [1,-1] domain: [44,5445]}}
+constraints {linear {vars: [26,25] coeffs: [1,-1] domain: [83,5445]}}
+constraints {linear {vars: [27,26] coeffs: [1,-1] domain: [89,5445]}}
+constraints {linear {vars: [28,27] coeffs: [1,-1] domain: [31,5445]}}
+constraints {linear {vars: [29,28] coeffs: [1,-1] domain: [84,5445]}}
+constraints {linear {vars: [100,29] coeffs: [1,-1] domain: [29,5445]}}
+constraints {linear {vars: [31,30] coeffs: [1,-1] domain: [80,5445]}}
+constraints {linear {vars: [32,31] coeffs: [1,-1] domain: [77,5445]}}
+constraints {linear {vars: [33,32] coeffs: [1,-1] domain: [56,5445]}}
+constraints {linear {vars: [34,33] coeffs: [1,-1] domain: [8,5445]}}
+constraints {linear {vars: [35,34] coeffs: [1,-1] domain: [30,5445]}}
+constraints {linear {vars: [36,35] coeffs: [1,-1] domain: [59,5445]}}
+constraints {linear {vars: [37,36] coeffs: [1,-1] domain: [38,5445]}}
+constraints {linear {vars: [38,37] coeffs: [1,-1] domain: [80,5445]}}
+constraints {linear {vars: [39,38] coeffs: [1,-1] domain: [41,5445]}}
+constraints {linear {vars: [100,39] coeffs: [1,-1] domain: [97,5445]}}
+constraints {linear {vars: [41,40] coeffs: [1,-1] domain: [91,5445]}}
+constraints {linear {vars: [42,41] coeffs: [1,-1] domain: [40,5445]}}
+constraints {linear {vars: [43,42] coeffs: [1,-1] domain: [88,5445]}}
+constraints {linear {vars: [44,43] coeffs: [1,-1] domain: [17,5445]}}
+constraints {linear {vars: [45,44] coeffs: [1,-1] domain: [71,5445]}}
+constraints {linear {vars: [46,45] coeffs: [1,-1] domain: [50,5445]}}
+constraints {linear {vars: [47,46] coeffs: [1,-1] domain: [59,5445]}}
+constraints {linear {vars: [48,47] coeffs: [1,-1] domain: [80,5445]}}
+constraints {linear {vars: [49,48] coeffs: [1,-1] domain: [56,5445]}}
+constraints {linear {vars: [100,49] coeffs: [1,-1] domain: [7,5445]}}
+constraints {linear {vars: [51,50] coeffs: [1,-1] domain: [8,5445]}}
+constraints {linear {vars: [52,51] coeffs: [1,-1] domain: [9,5445]}}
+constraints {linear {vars: [53,52] coeffs: [1,-1] domain: [58,5445]}}
+constraints {linear {vars: [54,53] coeffs: [1,-1] domain: [77,5445]}}
+constraints {linear {vars: [55,54] coeffs: [1,-1] domain: [29,5445]}}
+constraints {linear {vars: [56,55] coeffs: [1,-1] domain: [96,5445]}}
+constraints {linear {vars: [57,56] coeffs: [1,-1] domain: [45,5445]}}
+constraints {linear {vars: [58,57] coeffs: [1,-1] domain: [10,5445]}}
+constraints {linear {vars: [59,58] coeffs: [1,-1] domain: [54,5445]}}
+constraints {linear {vars: [100,59] coeffs: [1,-1] domain: [36,5445]}}
+constraints {linear {vars: [61,60] coeffs: [1,-1] domain: [70,5445]}}
+constraints {linear {vars: [62,61] coeffs: [1,-1] domain: [92,5445]}}
+constraints {linear {vars: [63,62] coeffs: [1,-1] domain: [98,5445]}}
+constraints {linear {vars: [64,63] coeffs: [1,-1] domain: [87,5445]}}
+constraints {linear {vars: [65,64] coeffs: [1,-1] domain: [99,5445]}}
+constraints {linear {vars: [66,65] coeffs: [1,-1] domain: [27,5445]}}
+constraints {linear {vars: [67,66] coeffs: [1,-1] domain: [86,5445]}}
+constraints {linear {vars: [68,67] coeffs: [1,-1] domain: [96,5445]}}
+constraints {linear {vars: [69,68] coeffs: [1,-1] domain: [28,5445]}}
+constraints {linear {vars: [100,69] coeffs: [1,-1] domain: [73,5445]}}
+constraints {linear {vars: [71,70] coeffs: [1,-1] domain: [95,5445]}}
+constraints {linear {vars: [72,71] coeffs: [1,-1] domain: [92,5445]}}
+constraints {linear {vars: [73,72] coeffs: [1,-1] domain: [85,5445]}}
+constraints {linear {vars: [74,73] coeffs: [1,-1] domain: [52,5445]}}
+constraints {linear {vars: [75,74] coeffs: [1,-1] domain: [81,5445]}}
+constraints {linear {vars: [76,75] coeffs: [1,-1] domain: [32,5445]}}
+constraints {linear {vars: [77,76] coeffs: [1,-1] domain: [39,5445]}}
+constraints {linear {vars: [78,77] coeffs: [1,-1] domain: [59,5445]}}
+constraints {linear {vars: [79,78] coeffs: [1,-1] domain: [41,5445]}}
+constraints {linear {vars: [100,79] coeffs: [1,-1] domain: [56,5445]}}
+constraints {linear {vars: [81,80] coeffs: [1,-1] domain: [60,5445]}}
+constraints {linear {vars: [82,81] coeffs: [1,-1] domain: [45,5445]}}
+constraints {linear {vars: [83,82] coeffs: [1,-1] domain: [88,5445]}}
+constraints {linear {vars: [84,83] coeffs: [1,-1] domain: [12,5445]}}
+constraints {linear {vars: [85,84] coeffs: [1,-1] domain: [7,5445]}}
+constraints {linear {vars: [86,85] coeffs: [1,-1] domain: [22,5445]}}
+constraints {linear {vars: [87,86] coeffs: [1,-1] domain: [93,5445]}}
+constraints {linear {vars: [88,87] coeffs: [1,-1] domain: [49,5445]}}
+constraints {linear {vars: [89,88] coeffs: [1,-1] domain: [69,5445]}}
+constraints {linear {vars: [100,89] coeffs: [1,-1] domain: [27,5445]}}
+constraints {linear {vars: [91,90] coeffs: [1,-1] domain: [21,5445]}}
+constraints {linear {vars: [92,91] coeffs: [1,-1] domain: [61,5445]}}
+constraints {linear {vars: [93,92] coeffs: [1,-1] domain: [68,5445]}}
+constraints {linear {vars: [94,93] coeffs: [1,-1] domain: [26,5445]}}
+constraints {linear {vars: [95,94] coeffs: [1,-1] domain: [82,5445]}}
+constraints {linear {vars: [96,95] coeffs: [1,-1] domain: [71,5445]}}
+constraints {linear {vars: [97,96] coeffs: [1,-1] domain: [44,5445]}}
+constraints {linear {vars: [98,97] coeffs: [1,-1] domain: [99,5445]}}
+constraints {linear {vars: [99,98] coeffs: [1,-1] domain: [33,5445]}}
+constraints {linear {vars: [100,99] coeffs: [1,-1] domain: [84,5445]}}
+objective {vars: 100 coeffs: 1 scaling_factor: 1}

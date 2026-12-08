@@ -1,0 +1,238 @@
+{
+  "tests": 1,
+  "failures": 1,
+  "disabled": 0,
+  "errors": 0,
+  "timestamp": "2026-12-08T16:53:39Z",
+  "time": "0.055s",
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "SolveCpModelTest",
+      "tests": 1,
+      "failures": 1,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:39Z",
+      "time": "0.055s",
+      "testsuite": [
+        {
+          "name": "JobShopAtMachineWorkloadBound",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8678,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:39Z",
+          "time": "0.055s",
+          "classname": "SolveCpModelTest",
+          "failures": [
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 13\n  objectives[1]\n    Which is: 10\ninstance=0\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 37\n  objectives[1]\n    Which is: 22\ninstance=1\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 60\n  objectives[1]\n    Which is: 28\ninstance=2\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 23\n  objectives[1]\n    Which is: 16\ninstance=3\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 28\n  objectives[1]\n    Which is: 17\ninstance=4\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 35\n  objectives[1]\n    Which is: 17\ninstance=5\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 19\n  objectives[1]\n    Which is: 11\ninstance=6\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 24\n  objectives[1]\n    Which is: 14\ninstance=7\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 13\n  objectives[1]\n    Which is: 11\ninstance=8\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 23\n  objectives[1]\n    Which is: 14\ninstance=9\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 43\n  objectives[1]\n    Which is: 17\ninstance=10\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 33\n  objectives[1]\n    Which is: 18\ninstance=11\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 20\n  objectives[1]\n    Which is: 13\ninstance=12\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 54\n  objectives[1]\n    Which is: 21\ninstance=13\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 32\n  objectives[1]\n    Which is: 18\ninstance=14\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 39\n  objectives[1]\n    Which is: 18\ninstance=15\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 33\n  objectives[1]\n    Which is: 17\ninstance=16\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 47\n  objectives[1]\n    Which is: 26\ninstance=17\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 47\n  objectives[1]\n    Which is: 21\ninstance=18\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 21\n  objectives[1]\n    Which is: 12\ninstance=19\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 33\n  objectives[1]\n    Which is: 15\ninstance=20\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 32\n  objectives[1]\n    Which is: 22\ninstance=21\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 15\n  objectives[1]\n    Which is: 11\ninstance=22\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 21\n  objectives[1]\n    Which is: 12\ninstance=23\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 31\n  objectives[1]\n    Which is: 22\ninstance=24\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 15\n  objectives[1]\n    Which is: 8\ninstance=25\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 15\n  objectives[1]\n    Which is: 12\ninstance=26\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 16\n  objectives[1]\n    Which is: 13\ninstance=27\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 14\n  objectives[1]\n    Which is: 12\ninstance=28\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 18\n  objectives[1]\n    Which is: 14\ninstance=29\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 40\n  objectives[1]\n    Which is: 18\ninstance=30\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 14\n  objectives[1]\n    Which is: 11\ninstance=31\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 19\n  objectives[1]\n    Which is: 13\ninstance=32\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 26\n  objectives[1]\n    Which is: 14\ninstance=33\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 38\n  objectives[1]\n    Which is: 18\ninstance=34\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 58\n  objectives[1]\n    Which is: 24\ninstance=35\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 16\n  objectives[1]\n    Which is: 10\ninstance=36\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 22\n  objectives[1]\n    Which is: 14\ninstance=37\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 28\n  objectives[1]\n    Which is: 17\ninstance=38\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 18\n  objectives[1]\n    Which is: 13\ninstance=39\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 19\n  objectives[1]\n    Which is: 14\ninstance=40\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 30\n  objectives[1]\n    Which is: 20\ninstance=41\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 39\n  objectives[1]\n    Which is: 21\ninstance=42\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 13\n  objectives[1]\n    Which is: 11\ninstance=43\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 38\n  objectives[1]\n    Which is: 16\ninstance=44\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 26\n  objectives[1]\n    Which is: 15\ninstance=45\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 10\n  objectives[1]\n    Which is: 8\ninstance=46\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 19\n  objectives[1]\n    Which is: 14\ninstance=47\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 30\n  objectives[1]\n    Which is: 17\ninstance=48\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8740\nExpected equality of these values:\n  objectives[0]\n    Which is: 55\n  objectives[1]\n    Which is: 26\ninstance=49\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:8746\nExpected: (num_at_bound) > (0), actual: 0 vs 0\n",
+              "type": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

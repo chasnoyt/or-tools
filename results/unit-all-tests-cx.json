@@ -1,0 +1,2333 @@
+{
+  "tests": 218,
+  "failures": 1,
+  "disabled": 0,
+  "errors": 0,
+  "timestamp": "2026-12-08T16:53:43Z",
+  "time": "3.256s",
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "LoadCpModelTest",
+      "tests": 14,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:43Z",
+      "time": "0.099s",
+      "testsuite": [
+        {
+          "name": "PureSatProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 92,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.01s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "PureSatProblemWithLimit",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 101,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "PureSatPresolveIgnoredWhenPresolveDisabled",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 111,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.004s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "BooleanLinearOptimizationProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 146,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.004s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "InvalidProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 201,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "UnsatProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 209,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "SimpleCumulative",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 226,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "LargeMultiEnforcedBoolAndEnumeratesExactSolutions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6977,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.031s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "LargeMultiEnforcedBoolAndOptimizationMatchesPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7021,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "FloatingPointObjectiveWithExpiredLimit",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7892,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "IntegerObjectiveExpiredBeforeCopyHasImpliedBounds",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7973,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "IntegerObjectiveTimeoutDuringPresolveReturnsValidFiniteBounds",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8039,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.02s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "FloatingPointObjectiveTimeoutDuringPresolveReturnsValidBound",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8139,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.021s",
+          "classname": "LoadCpModelTest"
+        },
+        {
+          "name": "PresolveSkipsFinalizationOnExpiredLimit",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8261,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "LoadCpModelTest"
+        }
+      ]
+    },
+    {
+      "name": "StopAfterFirstSolutionTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:43Z",
+      "time": "0.058s",
+      "testsuite": [
+        {
+          "name": "BooleanLinearOptimizationProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 155,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.058s",
+          "classname": "StopAfterFirstSolutionTest"
+        }
+      ]
+    },
+    {
+      "name": "RelativeGapLimitTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:43Z",
+      "time": "0.092s",
+      "testsuite": [
+        {
+          "name": "BooleanLinearOptimizationProblem",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 179,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.092s",
+          "classname": "RelativeGapLimitTest"
+        }
+      ]
+    },
+    {
+      "name": "SolverCpModelTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:43Z",
+      "time": "0s",
+      "testsuite": [
+        {
+          "name": "EmptyModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 244,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolverCpModelTest"
+        }
+      ]
+    },
+    {
+      "name": "SolveCpModelTest",
+      "tests": 119,
+      "failures": 1,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:43Z",
+      "time": "1.739s",
+      "testsuite": [
+        {
+          "name": "SimpleInterval",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 254,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SimpleOptionalIntervalFeasible",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 268,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SimpleOptionalIntervalInfeasible",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 297,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 326,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapStrongPropagationWithFixedSearch",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 355,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2DWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 428,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.005s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 466,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithEnforcementAndDynamicPrecedence",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 501,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NonInstantiatedVariables",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 533,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TrivialModelWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 573,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntervalsWithSeveralEnforcementLiterals",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 592,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TrivialLinearTranslatedModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 638,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SmallDualConnectedComponentsModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 716,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "DualConnectedComponentsModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 749,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 788,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsBis",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 817,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsDomainsWithHoleInVar",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 842,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsDomainsWithHoleInEnforcedLinear1",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 867,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsDomainsWithHoleInEnforcedLinear2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 896,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsDomainsWithHoleInLinear2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 928,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsAndCopyToResponse",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 956,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsOfEmptyModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 993,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionsAreCorrectlyPostsolvedInTheObserver",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1014,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveDomainLowerBound",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1030,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.017s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AtMostAndExactlyOneWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1050,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "BoolXorWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1071,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "BoolXorWithEnforcementLiteralPresolved",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1092,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntDivWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1113,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntModWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1134,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntProdWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1155,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SquareIntProdWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1178,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntProdWithEnforcementLiteralButNoTerms",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1198,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LinMaxObjectiveDomainLowerBoundInfeasible",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1212,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LinMaxUniqueTargetLowerBoundInfeasible",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1246,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LinMaxUniqueTarget",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1278,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LinMaxWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1310,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AllDifferentWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1332,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FeasibleCircuitWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1354,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InfeasibleCircuitDueToMultiArcsWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1390,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InfeasibleCircuitDueToMissingArcsWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1421,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "HintWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1506,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "BadHintWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1534,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EqualWeightAmoCompressionWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1561,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.004s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "PrimaryAmoFoldingSoundnessWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1600,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.007s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ForcedBadHint",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1667,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "UnforcedBadHint",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1694,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "HintWithNegativeRef",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1719,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintBasicTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1729,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.187s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintRepairTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1771,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.031s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintMinimizeL1DistanceTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1817,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintObjectiveTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1855,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintOptimalObjectiveTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1886,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintEnumerateTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1913,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SolutionHintAndAffineRelation",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1935,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "MultipleEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1954,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "IntProdWithNonAffineExpressions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1983,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TightenedDomains",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2038,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TightenedDomainsAfterPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2074,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TightenedDomains2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2111,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TightenedDomainsIfInfeasible",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2141,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "PermutedObjectiveNoPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2167,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TriviallyInfeasibleAssumptions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2183,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TriviallyInfeasibleNegatedAssumptions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2196,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsAndInfeasibility",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2209,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsAndInfeasibility2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2230,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsAndInfeasibility3",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2253,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "PureSatPresolveWithFixedAssumption",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2306,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FixedFalseAssumptionMergedWithFixedConstantVar",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2323,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsMappedToAffineRepresentative",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2351,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsContradictoryAndEquivalentViaAffine",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2447,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "AssumptionsWithEarlyFixedVariableRemoval",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2507,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "RegressionTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2555,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "RouteConstraintRegressionTest",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2570,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveInnerObjectiveBasic",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2588,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveInnerObjectiveFixedByUnaryConstraint",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2608,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveDomainWithCore",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2632,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveDomainWithCore2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2661,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnumerateAllSolutionsReservoir",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2689,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.007s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EmptyModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2730,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EmptyOptimizationModel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2738,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EmptyOptimizationModelBuggy",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2748,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EmptyOptimizationModelMultiThread",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2762,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EmptyOptimizationModelBuggyInterleave",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2777,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:43Z",
+          "time": "1s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ElementWithUnusedTargetAndUnfixedExpression",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6147,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "RelaxationInducedNeighborhoodGeneratorUnsatModel16Threads",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6173,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InnerObjectiveLowerBoundMatchesObjectiveWhenOptimal16Threads",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6209,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "CumulativeNegativeCapacity16Threads",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6254,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.068s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ExactFloatingPointObjectiveBoundsAndValue",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6488,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.009s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ExactFloatingPointObjectiveBoundWhenUnknownStatus",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6532,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FloatingPointObjectiveWithFractionalOffset",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6562,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.007s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "PostsolveLinMaxWithVariableRemovedInSatPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6601,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FloatingPointObjectiveBoundWithRoundedToZeroCoefficient",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6642,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FloatingPointObjectiveCallbacksReportTrueBoundsAndObjectives",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6673,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LnsPresolveTimeoutAdvancesDeterministicTime",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6764,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ViolationLsFindsAndImprovesSolutions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6842,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.099s",
+          "classname": "SolveCpModelTest",
+          "failures": [
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:6876\nValue of: log\nExpected: contains regular expression \"LS stats[\\\\s\\\\S]*'ls_\"\n  Actual: \"\\nStarting CP-SAT solver v10.0.9999\\nParameters: random_seed: 1 log_search_progress: true max_deterministic_time: 0.5 cp_model_presolve: false permute_variable_randomly: false use_absl_random: false num_workers: 1 use_ls_only: true feasibility_jump_batch_dtime: 0.005\\n\\nInitial optimization model '': (model_fingerprint: 0x45a5018ddddabfa)\\n#Variables: 6 (#bools: 5 #ints: 1 in objective) (5 primary variables)\\n  - 5 Booleans in [0,1]\\n  - 1 in [0,5]\\n#Constraints: 1\\n#kLinearN: 1 (#terms: 6)\\n\\nStarting initial copy and canonicalization of the input proto at 0.00s\\nStarting presolve at 0.00s\\n\\nPresolve summary:\\n  - 0 affine relations were detected.\\n\\nPresolved optimization model '': (model_fingerprint: 0x9669d3c8695a674b)\\n#Variables: 6 (#bools: 5 #ints: 1 in objective) (5 primary variables)\\n  - 5 Booleans in [0,1]\\n  - 1 in [0,5]\\n#Constraints: 1\\n#kLinearN: 1 (#terms: 6)\\n[Symmetry] Graph for symmetry has 7 nodes and 6 arcs.\\n[Symmetry] Symmetry computation done. time: 2.1096e-05 dtime: 1.77e-06\\n[Symmetry] #generators: 4, average support size: 2\\n[Symmetry] 1 orbits on 5 variables with sizes: 5\\n[Symmetry] Found orbitope of size 1 x 5\\n\\nPreloading model.\\n#Bound   0.00s best:inf   next:[0,15]     initial_domain\\n#Model   0.00s var:6\/6 constraints:1\/1\\nNot using shared tree search\\n\\nStarting search at 0.00s with 1 workers.\\n1 interleaved subsolver: [ls]\\n3 helper subsolvers: [neighborhood_helper, synchronization_agent, update_gap_integral]\\n31 ignored subsolvers: [core, default_lp, fixed, fs_random, fs_random_no_lp, fs_random_quick_restart, fs_random_quick_restart_no_lp, lb_tree_search, lns_graph_arc, lns_graph_cst, lns_graph_dec, lns_graph_var, lns_rnd_cst, lns_rnd_var, lns_small_component, max_lp, max_lp_sym, no_lp, objective_lb_search, objective_lb_search_max_lp, objective_lb_search_no_lp, objective_shaving_max_lp, objective_shaving_no_lp, probing_max_lp, probing_no_lp, pseudo_costs, quick_restart, quick_restart_no_lp, reduced_costs, shaving_max_lp, shaving_no_lp]\\n\\n#1       0.00s best:10    next:[0,9]      ls_restart_obj (batch:1 lin{mvs:1 evals:5} #w_updates:0 #perturb:0)\\n#2       0.00s best:9     next:[0,8]      ls_restart_perturb (batch:1 lin{mvs:2 evals:5} #w_updates:0 #perturb:0)\\n#3       0.00s best:8     next:[0,7]      ls_restart_decay_rweights (batch:1 lin{mvs:2 evals:7} #w_updates:1 #perturb:0)\\n#4       0.00s best:7     next:[0,6]      ls_restart_rweights (batch:1 lin{mvs:2 evals:7} #w_updates:1 #perturb:0)\\n#5       0.00s best:6     next:[0,5]      ls_restart_compound_rweights (batch:1 lin{mvs:0 evals:41} gen{mvs:12 evals:0} comp{mvs:4 btracks:4} #w_updates:1 #perturb:0)\\n#6       0.00s best:5     next:[0,4]      ls_restart_decay_compound_perturb (batch:1 lin{mvs:0 evals:17} gen{mvs:4 evals:0} comp{mvs:4 btracks:0} #w_updates:0 #perturb:0)\\n\\nTask timing           n [     min,      max]      avg      dev     time         n [     min,      max]      avg      dev    dtime\\n        'ls':       106 [ 15.16us,   1.27ms] 926.81us 249.66us  98.24ms       106 [ 13.47us,   5.01ms]   4.72ms   1.15ms 500.52ms\\n\\nLS stats                                         Batches  Restarts\/Perturbs  LinMoves  GenMoves  CompoundMoves  Backtracks  WeightUpdates  ScoreComputed\\n                                  'ls_restart':        8                  4     7'188         0              0           0         14'367         10'705\\n                         'ls_restart_compound':       10                  2         0    11'395          1'546       4'924          1'544         65'356\\n                 'ls_restart_compound_perturb':       11                  4         0    12'499          1'702       5'397          1'698         71'866\\n        'ls_restart_compound_perturb_rweights':        8                  6         0     8'701          1'178       3'760          1'177         53'289\\n                'ls_restart_compound_rweights':        3                  3         0     2'174            301         936            296         13'430\\n                            'ls_restart_decay':        5                  3     5'176         0              0           0          5'195          5'200\\n                   'ls_restart_decay_compound':        7                  6         0     7'616          1'034       3'290          1'027         46'596\\n           'ls_restart_decay_compound_perturb':        5                  4         0     4'349            596       1'875            587         26'729\\n  'ls_restart_decay_compound_perturb_rweights':        2                  1         0     2'162            296         933            295         13'332\\n          'ls_restart_decay_compound_rweights':        9                  5         0     9'774          1'326       4'222          1'325         59'952\\n                    'ls_restart_decay_perturb':        1                  1     1'035         0              0           0          1'039          1'043\\n           'ls_restart_decay_perturb_rweights':        7                  3     7'247         0              0           0          7'278          7'255\\n                   'ls_restart_decay_rweights':       13                  7    12'427         0              0           0         12'479         12'414\\n                              'ls_restart_obj':        1                  1         1         0              0           0              0              7\\n                          'ls_restart_perturb':        4                  3     2'698         0              0           0          5'387          4'029\\n                 'ls_restart_perturb_rweights':        5                  4     5'182         0              0           0          5'183          5'126\\n                         'ls_restart_rweights':        7                  4     6'222         0              0           0          6'220          6'149\\n\\nSolutions (6)                           Num   Rank\\n       'ls_restart_compound_rweights':    2  [4,5]\\n  'ls_restart_decay_compound_perturb':    2  [5,6]\\n          'ls_restart_decay_rweights':    2  [2,3]\\n                     'ls_restart_obj':    2  [0,1]\\n                 'ls_restart_perturb':    2  [1,2]\\n                'ls_restart_rweights':    2  [3,4]\\n\\nObjective bounds     Num\\n  'initial_domain':    1\\n\\nSolution repositories    Added  Queried  Synchro\\n    'alternative_path':      1        0        1\\n      'best_solutions':      7       60        7\\n   'fj solution hints':      0        0        0\\n       'near feasible':      0        0        0\\n\\nLRAT_status: NA\\nCpSolverResponse summary:\\nstatus: FEASIBLE\\nobjective: 5\\nbest_bound: 0\\nintegers: 0\\nbooleans: 0\\nconflicts: 0\\nbranches: 0\\npropagations: 0\\ninteger_propagations: 0\\nrestarts: 0\\nlp_iterations: 0\\nwalltime: 0.0987208\\nusertime: 0.098724\\ndeterministic_time: 0.500541\\ngap_integral: 0.805631\\nsolution_fingerprint: 0x168bfe44330fd777\\n\\n\"\n",
+              "type": ""
+            },
+            {
+              "failure": "ortools\/sat\/cp_model_solver_test.cc:6877\nValue of: log\nExpected: contains regular expression \"Task timing[\\\\s\\\\S]*'ls'\"\n  Actual: \"\\nStarting CP-SAT solver v10.0.9999\\nParameters: random_seed: 1 log_search_progress: true max_deterministic_time: 0.5 cp_model_presolve: false permute_variable_randomly: false use_absl_random: false num_workers: 1 use_ls_only: true feasibility_jump_batch_dtime: 0.005\\n\\nInitial optimization model '': (model_fingerprint: 0x45a5018ddddabfa)\\n#Variables: 6 (#bools: 5 #ints: 1 in objective) (5 primary variables)\\n  - 5 Booleans in [0,1]\\n  - 1 in [0,5]\\n#Constraints: 1\\n#kLinearN: 1 (#terms: 6)\\n\\nStarting initial copy and canonicalization of the input proto at 0.00s\\nStarting presolve at 0.00s\\n\\nPresolve summary:\\n  - 0 affine relations were detected.\\n\\nPresolved optimization model '': (model_fingerprint: 0x9669d3c8695a674b)\\n#Variables: 6 (#bools: 5 #ints: 1 in objective) (5 primary variables)\\n  - 5 Booleans in [0,1]\\n  - 1 in [0,5]\\n#Constraints: 1\\n#kLinearN: 1 (#terms: 6)\\n[Symmetry] Graph for symmetry has 7 nodes and 6 arcs.\\n[Symmetry] Symmetry computation done. time: 2.1096e-05 dtime: 1.77e-06\\n[Symmetry] #generators: 4, average support size: 2\\n[Symmetry] 1 orbits on 5 variables with sizes: 5\\n[Symmetry] Found orbitope of size 1 x 5\\n\\nPreloading model.\\n#Bound   0.00s best:inf   next:[0,15]     initial_domain\\n#Model   0.00s var:6\/6 constraints:1\/1\\nNot using shared tree search\\n\\nStarting search at 0.00s with 1 workers.\\n1 interleaved subsolver: [ls]\\n3 helper subsolvers: [neighborhood_helper, synchronization_agent, update_gap_integral]\\n31 ignored subsolvers: [core, default_lp, fixed, fs_random, fs_random_no_lp, fs_random_quick_restart, fs_random_quick_restart_no_lp, lb_tree_search, lns_graph_arc, lns_graph_cst, lns_graph_dec, lns_graph_var, lns_rnd_cst, lns_rnd_var, lns_small_component, max_lp, max_lp_sym, no_lp, objective_lb_search, objective_lb_search_max_lp, objective_lb_search_no_lp, objective_shaving_max_lp, objective_shaving_no_lp, probing_max_lp, probing_no_lp, pseudo_costs, quick_restart, quick_restart_no_lp, reduced_costs, shaving_max_lp, shaving_no_lp]\\n\\n#1       0.00s best:10    next:[0,9]      ls_restart_obj (batch:1 lin{mvs:1 evals:5} #w_updates:0 #perturb:0)\\n#2       0.00s best:9     next:[0,8]      ls_restart_perturb (batch:1 lin{mvs:2 evals:5} #w_updates:0 #perturb:0)\\n#3       0.00s best:8     next:[0,7]      ls_restart_decay_rweights (batch:1 lin{mvs:2 evals:7} #w_updates:1 #perturb:0)\\n#4       0.00s best:7     next:[0,6]      ls_restart_rweights (batch:1 lin{mvs:2 evals:7} #w_updates:1 #perturb:0)\\n#5       0.00s best:6     next:[0,5]      ls_restart_compound_rweights (batch:1 lin{mvs:0 evals:41} gen{mvs:12 evals:0} comp{mvs:4 btracks:4} #w_updates:1 #perturb:0)\\n#6       0.00s best:5     next:[0,4]      ls_restart_decay_compound_perturb (batch:1 lin{mvs:0 evals:17} gen{mvs:4 evals:0} comp{mvs:4 btracks:0} #w_updates:0 #perturb:0)\\n\\nTask timing           n [     min,      max]      avg      dev     time         n [     min,      max]      avg      dev    dtime\\n        'ls':       106 [ 15.16us,   1.27ms] 926.81us 249.66us  98.24ms       106 [ 13.47us,   5.01ms]   4.72ms   1.15ms 500.52ms\\n\\nLS stats                                         Batches  Restarts\/Perturbs  LinMoves  GenMoves  CompoundMoves  Backtracks  WeightUpdates  ScoreComputed\\n                                  'ls_restart':        8                  4     7'188         0              0           0         14'367         10'705\\n                         'ls_restart_compound':       10                  2         0    11'395          1'546       4'924          1'544         65'356\\n                 'ls_restart_compound_perturb':       11                  4         0    12'499          1'702       5'397          1'698         71'866\\n        'ls_restart_compound_perturb_rweights':        8                  6         0     8'701          1'178       3'760          1'177         53'289\\n                'ls_restart_compound_rweights':        3                  3         0     2'174            301         936            296         13'430\\n                            'ls_restart_decay':        5                  3     5'176         0              0           0          5'195          5'200\\n                   'ls_restart_decay_compound':        7                  6         0     7'616          1'034       3'290          1'027         46'596\\n           'ls_restart_decay_compound_perturb':        5                  4         0     4'349            596       1'875            587         26'729\\n  'ls_restart_decay_compound_perturb_rweights':        2                  1         0     2'162            296         933            295         13'332\\n          'ls_restart_decay_compound_rweights':        9                  5         0     9'774          1'326       4'222          1'325         59'952\\n                    'ls_restart_decay_perturb':        1                  1     1'035         0              0           0          1'039          1'043\\n           'ls_restart_decay_perturb_rweights':        7                  3     7'247         0              0           0          7'278          7'255\\n                   'ls_restart_decay_rweights':       13                  7    12'427         0              0           0         12'479         12'414\\n                              'ls_restart_obj':        1                  1         1         0              0           0              0              7\\n                          'ls_restart_perturb':        4                  3     2'698         0              0           0          5'387          4'029\\n                 'ls_restart_perturb_rweights':        5                  4     5'182         0              0           0          5'183          5'126\\n                         'ls_restart_rweights':        7                  4     6'222         0              0           0          6'220          6'149\\n\\nSolutions (6)                           Num   Rank\\n       'ls_restart_compound_rweights':    2  [4,5]\\n  'ls_restart_decay_compound_perturb':    2  [5,6]\\n          'ls_restart_decay_rweights':    2  [2,3]\\n                     'ls_restart_obj':    2  [0,1]\\n                 'ls_restart_perturb':    2  [1,2]\\n                'ls_restart_rweights':    2  [3,4]\\n\\nObjective bounds     Num\\n  'initial_domain':    1\\n\\nSolution repositories    Added  Queried  Synchro\\n    'alternative_path':      1        0        1\\n      'best_solutions':      7       60        7\\n   'fj solution hints':      0        0        0\\n       'near feasible':      0        0        0\\n\\nLRAT_status: NA\\nCpSolverResponse summary:\\nstatus: FEASIBLE\\nobjective: 5\\nbest_bound: 0\\nintegers: 0\\nbooleans: 0\\nconflicts: 0\\nbranches: 0\\npropagations: 0\\ninteger_propagations: 0\\nrestarts: 0\\nlp_iterations: 0\\nwalltime: 0.0987208\\nusertime: 0.098724\\ndeterministic_time: 0.500541\\ngap_integral: 0.805631\\nsolution_fingerprint: 0x168bfe44330fd777\\n\\n\"\n",
+              "type": ""
+            }
+          ]
+        },
+        {
+          "name": "ViolationLsPureSatisfactionStopsAfterFirstSolution",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6880,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ViolationLsStopsAfterFirstSolutionWhenUseLnsOnly",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6903,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.004s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "UseFeasibilityJumpAndNumViolationLsControlPhasesIndependently",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6927,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "MaxHsPropagatesInfeasibleHittingSetSubmodel",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7066,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapZeroSizeAndDuplicatesWithoutPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7094,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "DuplicatePositiveSizeIntervalInCombinedNoOverlap",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7172,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnforcedNoOverlapDoesNotLeakUnconditionalPrecedences",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7197,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "PresolveCircuitSingletonFixesIncidentSelfLoop",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7228,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InnerObjectiveValueWithPresolveTransformations",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7287,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.004s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InnerObjectiveValueUnsetWithoutSolutionOrObjective",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7422,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:44Z",
+          "time": "0.002s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TightenedDomainsContainSolutionWithStrictlyBetterInnerObjective",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7491,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ReservoirOverflowMatchesWithoutPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7621,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnforcedLinMaxRelaxationOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7651,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "EnforcedReservoirEncodingPostsolveNoOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7693,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "SchedulingUpperBoundsScalingOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7734,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "LinMaxRelaxationLargeOffsets",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7800,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapReasonLargeIntervalOffsets",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 7838,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "TimeTableEdgeFindingLargeHorizonCapacityOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8286,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2DSplitOptionalBoxHint",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8346,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.046s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "InterleaveSearchWithHintInfeasibleDuringLoading",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8432,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.021s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "FixedSearchWithSharedObjectiveBounds",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8493,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "ViolationLsEnforcedCumulative",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8574,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "OptimizeWithCoreAndDynamicPrecedenceInCumulative",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8628,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "SolveCpModelTest"
+        },
+        {
+          "name": "JobShopAtMachineWorkloadBound",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 8678,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.09s",
+          "classname": "SolveCpModelTest"
+        }
+      ]
+    },
+    {
+      "name": "ConvertMPModelProtoToCpModelProtoTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "0.001s",
+      "testsuite": [
+        {
+          "name": "SimpleLinearExampleWithMaximize",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 676,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "ConvertMPModelProtoToCpModelProtoTest"
+        }
+      ]
+    },
+    {
+      "name": "CircuitConstraintTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "0.033s",
+      "testsuite": [
+        {
+          "name": "RouteConstraintWithEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 1466,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.033s",
+          "classname": "CircuitConstraintTest"
+        }
+      ]
+    },
+    {
+      "name": "PresolveCpModelTest",
+      "tests": 75,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "0.166s",
+      "testsuite": [
+        {
+          "name": "Issue4068",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2802,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "EmptyExactlyOne",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2877,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PresolveStatusChangeCallbacks",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2887,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "EmptyConstantProduct",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2935,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "EmptyElement",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2944,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "EmptyCumulativeNegativeCapacity",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2953,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "BadAutomaton",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2962,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ConstantEnforcementLiteral",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2979,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "EmptySearchStrategyExpr",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 2993,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ConstantSearchStrategyExpr",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3007,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NegativeElement",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3021,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NegativeAutomaton",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3033,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ImpossibleInterval",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3052,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "BadCumulative",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3068,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NegatedStrategy",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3078,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3094,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithOverflow2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3125,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2dCornerCase",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3140,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "BadDivision",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3175,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithNegativeCapacity",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3194,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TrivialTableNegated",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3228,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TrivialTable",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3250,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TableWithOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3459,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ProdOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3477,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ModuloNotCanonical",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3502,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithOverflow3",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3526,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeWithOverflow4",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3572,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "FoundByFuzzing",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3618,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "AllDifferentNotCanonical",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4025,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "HintGetBrokenByPresolve",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4050,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "DisjunctiveFromFuzzing",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4089,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PresolveChangesFeasibility",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4127,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PresolveChangesFeasibility2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4145,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "HintContradictsAssumptions",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4173,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeOutOfBoundsRead",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4187,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "InverseCrash",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4207,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeOutOfBoundsReadFixedDemand",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4225,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PresolveChangesFeasibilityMultiplication",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4274,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "BadNoOverlap2d",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4299,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapLinearizationOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4333,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TableHintBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4367,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "LinearizationBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4402,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "DetectDuplicateColumnsOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4435,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TableExpandPreservesSolutionHint",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4459,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "TableExpandPreservesSolutionHint2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4491,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PresolveOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4528,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "InverseBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4559,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "FuzzerCrash3",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4600,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.008s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "PotentialOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4939,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "LinearizationOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 4981,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "LinearizationOverflow2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5018,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "IntervalThatCanOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5047,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ProdPotentialOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5091,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeCornerCase",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5123,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ReservoirTimeExprsNearOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5147,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ProdPotentialOverflow2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5173,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2dBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5202,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2dBug2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5243,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "LinMaxBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5273,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "InverseBug2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5299,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ElementBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5335,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "AutomatonBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5365,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5398,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlapBug2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5457,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.007s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "LinMaxBug2",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5530,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2dBug3",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5548,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ObjectiveOverflow",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5621,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.005s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "NoOverlap2DCumulativeRelaxationBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5678,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.002s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "ReservoirBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5735,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "IntModBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5768,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.001s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeBugWithEmptyInterval",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5787,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.008s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeBug3",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5911,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "CumulativeBug4",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5950,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.004s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "AutomatonNonCanonical",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6001,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.003s",
+          "classname": "PresolveCpModelTest"
+        },
+        {
+          "name": "SolutionCrushBug",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6048,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "PresolveCpModelTest"
+        }
+      ]
+    },
+    {
+      "name": "NoOverlap2dCpModelTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "0.026s",
+      "testsuite": [
+        {
+          "name": "RequiresLns",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 3271,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0.026s",
+          "classname": "NoOverlap2dCpModelTest"
+        }
+      ]
+    },
+    {
+      "name": "StopSolveTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "0s",
+      "testsuite": [
+        {
+          "name": "StopBeforeStart",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 5661,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "0s",
+          "classname": "StopSolveTest"
+        }
+      ]
+    },
+    {
+      "name": "CpModelSolverTest",
+      "tests": 2,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:45Z",
+      "time": "1.032s",
+      "testsuite": [
+        {
+          "name": "LratProofIsValidForRandom3Sat",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6079,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:45Z",
+          "time": "1.016s",
+          "classname": "CpModelSolverTest"
+        },
+        {
+          "name": "AddSubsolverGeneratesAndRunsTask",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6126,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:46Z",
+          "time": "0.016s",
+          "classname": "CpModelSolverTest"
+        }
+      ]
+    },
+    {
+      "name": "CpModelTest",
+      "tests": 1,
+      "failures": 0,
+      "disabled": 0,
+      "errors": 0,
+      "timestamp": "2026-12-08T16:53:46Z",
+      "time": "0.005s",
+      "testsuite": [
+        {
+          "name": "RaceConditionOnLinearPropagator",
+          "file": "ortools\/sat\/cp_model_solver_test.cc",
+          "line": 6292,
+          "status": "RUN",
+          "result": "COMPLETED",
+          "timestamp": "2026-12-08T16:53:46Z",
+          "time": "0.005s",
+          "classname": "CpModelTest"
+        }
+      ]
+    }
+  ]
+}
